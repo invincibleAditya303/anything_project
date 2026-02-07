@@ -1,0 +1,19 @@
+POST http://localhost:5000/auth/register
+Content-Type: application/json
+
+{
+    "username": "john_doe",
+    "password": "john@123",
+    "role": "admin"
+}
+###
+
+POST http://localhost:5000/customer/add
+Content-Type: application/json
+
+{
+    "firstName": "Alex",
+    "lastName": "Charles",
+    "phoneNumber": "9949129318"
+}
+###
